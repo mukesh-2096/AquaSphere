@@ -15,7 +15,7 @@ const LISTINGS = [
     quantity: "1,500 kg",
     count: "40/kg",
     price: "₹425/kg",
-    image: "/images/harvest-bhimavaram.svg",
+    image: "/images/harvest-bhimavaram.jpeg",
   },
   {
     id: "2",
@@ -26,7 +26,7 @@ const LISTINGS = [
     quantity: "2,000 kg",
     count: "50/kg",
     price: "₹390/kg",
-    image: "/images/harvest-nellore.svg",
+    image: "/images/harvest-nellore.jpg",
   },
   {
     id: "3",
@@ -37,7 +37,7 @@ const LISTINGS = [
     quantity: "2,400 kg",
     count: "30/kg",
     price: "₹465/kg",
-    image: "/images/shrimp-marketplace.svg",
+    image: "/images/shrimp-marketplace.webp",
   },
 ];
 

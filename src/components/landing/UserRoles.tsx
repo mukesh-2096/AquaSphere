@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { FadeUp } from "@/components/ui/MotionPrimitives";
@@ -36,6 +37,16 @@ export function UserRoles() {
           <h2 className="mt-3 font-heading text-3xl leading-tight font-extrabold text-[#0B2545] sm:text-4xl">
             Take control of your crop and your earnings.
           </h2>
+
+          <div className="relative mt-6 h-44 w-full overflow-hidden rounded-2xl border border-[#0891B2]/20 shadow-xs">
+            <Image
+              src="/images/role-farmer.jpg"
+              alt="Shrimp farmer holding freshly harvested shrimp at the pond"
+              fill
+              sizes="(max-width: 1024px) 100vw, 512px"
+              className="object-cover object-top"
+            />
+          </div>
 
           <ul className="mt-8 divide-y divide-[#0891B2]/15 border-y border-[#0891B2]/15">
             {FARMER_BENEFITS.map((item) => (
@@ -75,6 +86,16 @@ export function UserRoles() {
           <h2 className="mt-3 font-heading text-3xl leading-tight font-extrabold text-white sm:text-4xl">
             Discover harvests and source shrimp efficiently.
           </h2>
+
+          <div className="relative mt-6 h-44 w-full overflow-hidden rounded-2xl border border-white/15 shadow-xs">
+            <Image
+              src="/images/shrimp-marketplace.webp"
+              alt="Fresh graded Vannamei shrimp ready for direct B2B procurement"
+              fill
+              sizes="(max-width: 1024px) 100vw, 512px"
+              className="object-cover"
+            />
+          </div>
 
           <ul className="mt-8 divide-y divide-white/15 border-y border-white/15">
             {BUYER_BENEFITS.map((item) => (
