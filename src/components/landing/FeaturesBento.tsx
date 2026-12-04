@@ -98,7 +98,7 @@ export function FeaturesBento() {
               {/* Pond Visual + Live Telemetry Strip */}
               <div className="relative mt-6 overflow-hidden rounded-2xl">
                 <Image
-                  src="/images/farm-management.svg"
+                  src="/images/farm-management.webp"
                   alt="Aquaculture pond layout and telemetry view"
                   width={800}
                   height={420}
@@ -211,7 +211,7 @@ export function FeaturesBento() {
               </div>
               <div className="mt-5 overflow-hidden rounded-2xl">
                 <Image
-                  src="/images/shrimp-marketplace.svg"
+                  src="/images/shrimp-marketplace.webp"
                   alt="Fresh harvested Vannamei shrimp ready for direct trading"
                   width={720}
                   height={420}

@@ -16,7 +16,7 @@ export function Hero() {
       id="home"
       className="relative flex min-h-screen items-center overflow-hidden bg-[#0B2545] pt-28 pb-16 text-white sm:pt-32 sm:pb-20"
     >
-      {/* Full-Bleed Sunrise Vannamei Pond Photography */}
+      {/* Full-Bleed Shrimp Aquaculture Pond Photography */}
       <Image
         src="/images/Aerial view of Vannamei shrimp aquaculture pond with aerators at sunrise.jpg"
         alt="Aerial view of Vannamei shrimp aquaculture pond with aerators at sunrise"
