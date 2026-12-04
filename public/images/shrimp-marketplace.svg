@@ -1,0 +1,35 @@
+<svg width="720" height="420" viewBox="0 0 720 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="crateBg" x1="0" y1="0" x2="720" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECFEFF"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <linearGradient id="shrimpBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDBA74"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="20" fill="url(#crateBg)"/>
+  <!-- Harvest Crate Rim -->
+  <rect x="70" y="65" width="580" height="290" rx="24" fill="#0891B2" fill-opacity="0.14" stroke="#0891B2" stroke-width="3"/>
+  <rect x="92" y="87" width="536" height="246" rx="16" fill="#FFFFFF" fill-opacity="0.72"/>
+  <!-- Ice cubes background pattern -->
+  <g fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1.5">
+    <rect x="130" y="120" width="46" height="46" rx="8" transform="rotate(-10 130 120)"/>
+    <rect x="275" y="140" width="42" height="42" rx="8" transform="rotate(12 275 140)"/>
+    <rect x="440" y="115" width="48" height="48" rx="8" transform="rotate(-8 440 115)"/>
+    <rect x="525" y="210" width="44" height="44" rx="8" transform="rotate(15 525 210)"/>
+    <rect x="185" y="235" width="46" height="46" rx="8" transform="rotate(8 185 235)"/>
+  </g>
+  <!-- Vannamei Shrimp Illustrations -->
+  <g stroke="#0B2545" stroke-opacity="0.18" stroke-width="1.5">
+    <path d="M180 210 C195 165, 255 155, 295 182 C312 194, 315 218, 296 232 C275 247, 240 236, 224 218" fill="url(#shrimpBody)" stroke-width="2"/>
+    <path d="M325 188 C345 142, 410 136, 448 166 C464 179, 464 205, 445 219 C425 234, 388 221, 372 200" fill="url(#shrimpBody)" stroke-width="2"/>
+    <path d="M260 278 C278 232, 340 226, 378 254 C394 266, 394 292, 374 306 C354 320, 318 308, 304 288" fill="url(#shrimpBody)" stroke-width="2"/>
+    <path d="M415 268 C435 224, 496 218, 534 246 C550 258, 550 284, 530 298 C510 312, 475 300, 460 280" fill="url(#shrimpBody)" stroke-width="2"/>
+  </g>
+  <!-- Freshness tag -->
+  <rect x="465" y="106" width="142" height="36" rx="18" fill="#0B2545"/>
+  <circle cx="487" cy="124" r="5" fill="#2DD4BF"/>
+  <text x="500" y="128" fill="#ECFEFF" font-family="sans-serif" font-size="13" font-weight="700">40/KG • GRADE A</text>
+</svg>

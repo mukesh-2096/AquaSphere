@@ -1,0 +1,18 @@
+<svg width="720" height="440" viewBox="0 0 720 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="neBg" x1="0" y1="0" x2="720" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="55%" stop-color="#0891B2"/>
+      <stop offset="100%" stop-color="#0B2545"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="440" fill="url(#neBg)"/>
+  <ellipse cx="360" cy="240" rx="220" ry="110" fill="#ECFEFF" fill-opacity="0.12"/>
+  <!-- Grading tray -->
+  <rect x="170" y="135" width="380" height="190" rx="24" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="190" y="155" width="340" height="150" rx="16" fill="#ECFEFF"/>
+  <path d="M240 235 C258 192, 318 186, 355 212 C370 223, 370 245, 352 258 C332 272, 298 260, 282 242" fill="#FB923C"/>
+  <path d="M380 228 C398 186, 458 180, 492 206 C508 218, 508 240, 490 253 C470 266, 436 254, 422 236" fill="#FDBA74"/>
+  <rect x="32" y="32" width="188" height="36" rx="18" fill="#0B2545" fill-opacity="0.82"/>
+  <text x="50" y="55" fill="#ECFEFF" font-family="sans-serif" font-size="13" font-weight="700">NELLORE • COASTAL AP</text>
+</svg>

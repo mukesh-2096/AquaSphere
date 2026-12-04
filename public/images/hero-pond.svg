@@ -1,0 +1,65 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="480" y1="0" x2="480" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="55%" stop-color="#0E4D6B"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="pond1" x1="120" y1="260" x2="840" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="45%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#0B2545"/>
+    </linearGradient>
+    <linearGradient id="pond2" x1="560" y1="220" x2="940" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#0B2545"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(710 190) rotate(90) scale(160 240)">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0B2545" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="720" fill="url(#sky)"/>
+  <rect width="960" height="420" fill="url(#sunGlow)"/>
+  <!-- Horizon coconut palms silhouette -->
+  <path d="M0 240 Q240 218 480 232 T960 226 L960 280 L0 280 Z" fill="#0D3B4C"/>
+  <g fill="#082436">
+    <path d="M90 232 Q95 190 102 170 M102 170 Q80 162 66 175 M102 170 Q124 160 138 174 M102 170 Q92 148 76 152 M102 170 Q118 148 132 154" stroke="#082436" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M180 228 Q182 196 186 180 M186 180 Q168 175 158 184 M186 180 Q204 174 214 185" stroke="#082436" stroke-width="3" stroke-linecap="round"/>
+    <path d="M845 224 Q840 185 836 164 M836 164 Q814 156 802 168 M836 164 Q858 156 870 168" stroke="#082436" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+  <!-- Far Pond -->
+  <polygon points="480,248 960,248 960,470 590,470" fill="url(#pond2)"/>
+  <!-- Main Foreground Shrimp Pond -->
+  <polygon points="0,268 620,268 960,515 960,720 0,720" fill="url(#pond1)"/>
+  <!-- Earthen Bund Divider -->
+  <polygon points="0,256 640,256 960,498 960,536 600,282 0,282" fill="#2A4D59"/>
+  <polygon points="0,256 640,256 960,498 960,510 618,268 0,268" fill="#52796F"/>
+  <!-- Sun reflection on water -->
+  <ellipse cx="470" cy="390" rx="190" ry="34" fill="#ECFEFF" fill-opacity="0.14"/>
+  <ellipse cx="320" cy="495" rx="220" ry="42" fill="#2DD4BF" fill-opacity="0.15"/>
+  <!-- Paddlewheel Aerators & Whitewater Wake -->
+  <g transform="translate(220, 418)">
+    <ellipse cx="75" cy="18" rx="95" ry="20" fill="#ECFEFF" fill-opacity="0.22"/>
+    <rect x="20" y="6" width="110" height="10" rx="5" fill="#ECFEFF" fill-opacity="0.85"/>
+    <circle cx="38" cy="11" r="14" stroke="#ECFEFF" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <circle cx="112" cy="11" r="14" stroke="#ECFEFF" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <path d="M-20 32 Q75 48 175 30" stroke="#ECFEFF" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-5 44 Q75 60 160 42" stroke="#ECFEFF" stroke-opacity="0.25" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(520, 520)">
+    <ellipse cx="75" cy="18" rx="105" ry="22" fill="#ECFEFF" fill-opacity="0.2"/>
+    <rect x="18" y="6" width="114" height="11" rx="5.5" fill="#ECFEFF" fill-opacity="0.85"/>
+    <circle cx="38" cy="11" r="15" stroke="#ECFEFF" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <circle cx="114" cy="11" r="15" stroke="#ECFEFF" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <path d="M-30 34 Q75 52 185 32" stroke="#ECFEFF" stroke-opacity="0.4" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- Water Surface Ripples -->
+  <g stroke="#ECFEFF" stroke-opacity="0.18" stroke-width="1.8" stroke-linecap="round">
+    <path d="M70 595 Q150 585 230 595"/>
+    <path d="M130 645 Q240 632 340 645"/>
+    <path d="M680 355 Q760 347 845 355"/>
+    <path d="M710 620 Q800 608 895 620"/>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "marketplace": "Marketplace",
+    "aboutUs": "About Us",
+    "login": "Login",
+    "getStarted": "Get Started",
+    "langToggle": "తెలుగు"
+  },
+  "hero": {
+    "eyebrow": "THE SMARTER WAY TO FARM & TRADE",
+    "titleLine1": "From Pond to Profit.",
+    "titleLine2": "Grow Smarter. Sell Better.",
+    "subtitle": "Manage your shrimp farms, understand your crop economics, connect with buyers and make confident harvest decisions — all in one platform.",
+    "ctaFarmer": "Get Started as Farmer",
+    "ctaMarketplace": "Explore Marketplace",
+    "badge": "Built for Vannamei shrimp farming",
+    "pillars": ["Farm Management", "Crop Intelligence", "Direct Trading"],
+    "floating": {
+      "biomassLabel": "Estimated Biomass",
+      "biomassValue": "1,500 kg",
+      "expensesLabel": "Crop Expenses",
+      "expensesValue": "₹4,45,000",
+      "profitLabel": "Projected Profit",
+      "profitValue": "₹1,84,000"
+    }
+  },
+  "problem": {
+    "heading": "Shrimp farming shouldn't be a guessing game.",
+    "subheading": "Farmers work hard to grow their crops. Making informed decisions about costs, harvests and selling shouldn't be another challenge.",
+    "closing": "One connected platform to manage your crop, understand your costs and choose your buyer."
+  },
+  "features": {
+    "heading": "Everything your shrimp farm needs.",
+    "footnote": "Proposed feature layout with illustrative data."
+  },
+  "howItWorks": {
+    "heading": "From stocking to selling, simplified."
+  },
+  "simulator": {
+    "eyebrow": "TRY AQUASPHERE",
+    "heading": "Know your profit before you harvest.",
+    "subheading": "Adjust your harvest details and see how they affect your estimated earnings.",
+    "disclaimer": "Illustrative estimates only. These are not live market prices or guaranteed earnings."
+  },
+  "marketplace": {
+    "heading": "Connecting farmers. Empowering buyers.",
+    "subheading": "Discover upcoming shrimp harvests, explore available quantities and connect directly with farmers.",
+    "footnote": "Sample listings for demonstration, not actual available harvests.",
+    "viewAll": "View All Listings"
+  },
+  "mobile": {
+    "eyebrow": "YOUR FARM IN YOUR POCKET",
+    "heading": "Your farm. Anytime. Anywhere.",
+    "subheading": "Manage your shrimp farm directly from your smartphone."
+  },
+  "cta": {
+    "heading": "Better Farming. Better Decisions. Better Returns.",
+    "subheading": "Take the next step towards smarter shrimp farming with AquaSphere.",
+    "tagline": "Know Your Crop. Know Your Cost. Choose Your Buyer."
+  }
+}

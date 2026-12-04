@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --deep-ocean: #0b2545;
+  --aqua-blue: #0891b2;
+  --sea-green: #0f766e;
+  --ice-blue: #ecfeff;
+  --off-white: #f8fafc;
+  --pure-white: #ffffff;
+}
+
+@theme inline {
+  --color-ocean: #0b2545;
+  --color-aqua: #0891b2;
+  --color-sea: #0f766e;
+  --color-ice: #ecfeff;
+  --color-offwhite: #f8fafc;
+  --font-heading: "Plus Jakarta Sans", "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-telugu: "Noto Sans Telugu", "Nirmala UI", "Kohinoor Telugu", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", ui-monospace, monospace;
+}
+
+body {
+  background-color: var(--off-white);
+  color: var(--deep-ocean);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-telugu {
+  font-family: var(--font-telugu), var(--font-sans);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Transparent-track scrollbar for the dark navy sidebar */
+.sidebar-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-button {
+  display: none;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.22);
+  border-radius: 9999px;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.38);
+}

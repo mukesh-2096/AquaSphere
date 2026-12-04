@@ -1,0 +1,33 @@
+<svg width="800" height="420" viewBox="0 0 800 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <!-- Pond Grid -->
+  <rect x="44" y="42" width="335" height="336" rx="18" fill="#0891B2" fill-opacity="0.32" stroke="#ECFEFF" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="421" y="42" width="335" height="156" rx="18" fill="#0891B2" fill-opacity="0.24" stroke="#ECFEFF" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="421" y="222" width="335" height="156" rx="18" fill="#0F766E" fill-opacity="0.4" stroke="#ECFEFF" stroke-opacity="0.22" stroke-width="2"/>
+  <!-- Aerator wakes -->
+  <g transform="translate(150, 190)">
+    <ellipse cx="60" cy="14" rx="82" ry="20" fill="#ECFEFF" fill-opacity="0.16"/>
+    <rect x="12" y="6" width="96" height="8" rx="4" fill="#ECFEFF" fill-opacity="0.85"/>
+    <circle cx="28" cy="10" r="12" stroke="#ECFEFF" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="92" cy="10" r="12" stroke="#ECFEFF" stroke-width="2" stroke-dasharray="3 3"/>
+  </g>
+  <g transform="translate(530, 108)">
+    <ellipse cx="55" cy="12" rx="68" ry="16" fill="#ECFEFF" fill-opacity="0.15"/>
+    <rect x="10" y="5" width="90" height="7" rx="3.5" fill="#ECFEFF" fill-opacity="0.8"/>
+  </g>
+  <g transform="translate(530, 288)">
+    <ellipse cx="55" cy="12" rx="68" ry="16" fill="#ECFEFF" fill-opacity="0.15"/>
+    <rect x="10" y="5" width="90" height="7" rx="3.5" fill="#ECFEFF" fill-opacity="0.8"/>
+  </g>
+  <!-- Water telemetry nodes -->
+  <circle cx="96" cy="96" r="8" fill="#2DD4BF"/>
+  <circle cx="96" cy="96" r="18" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="2"/>
+  <circle cx="470" cy="84" r="7" fill="#ECFEFF"/>
+  <circle cx="470" cy="264" r="7" fill="#2DD4BF"/>
+</svg>
